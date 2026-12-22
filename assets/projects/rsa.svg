@@ -4,5 +4,5 @@
 <circle cx="392" cy="48" r="32" fill="#c9b6ff" opacity=".16"/><g transform="translate(368,24)" color="#c9b6ff"><rect x="9" y="21" width="30" height="23" rx="5" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 21v-7a9 9 0 0 1 18 0v7M24 30v6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="24" y="40" font-size="12" font-weight="bold" letter-spacing="2" fill="#c9b6ff">CRYPTO HARDWARE</text>
 <text x="24" y="78" font-size="22" font-weight="bold" fill="#ffffff">RSA-2048 Accelerator</text>
-<text x="24" y="112" font-size="15" fill="#cfe2f0">Montgomery multiplier and CRT</text><text x="24" y="134" font-size="15" fill="#cfe2f0">for PERURI Chip Hackathon 2026</text>
+<text x="24" y="112" font-size="15" fill="#cfe2f0">Montgomery multiplier and CRT</text><text x="24" y="134" font-size="15" fill="#cfe2f0">with a memory-mapped interface</text>
 <text x="24" y="180" font-size="13" fill="#c9b6ff">SystemVerilog · Python</text></svg>
