@@ -10,6 +10,21 @@ I design hardware and the software around it.
 
 ---
 
+## Projects
+
+<p align="center">
+<a href="https://github.com/akiratanaya/chipathon26-SAR_ADC"><img src="assets/projects/sar.svg" width="49%" alt="Asynchronous SAR ADC: 8-bit, 10 MS/s in GF180MCU IEEE SSCS Chipathon 2026 team" /></a>
+<a href="https://github.com/akiratanaya/rv32i-single-cycle-fpga"><img src="assets/projects/rv32i.svg" width="49%" alt="RV32I Processor: Single-cycle RISC-V core, validated on a DE10-Lite board" /></a>
+<a href="https://github.com/akiratanaya/RSA-FPGA"><img src="assets/projects/rsa.svg" width="49%" alt="RSA-2048 Accelerator: Montgomery multiplier and CRT for PERURI Chip Hackathon 2026" /></a>
+<a href="https://github.com/akiratanaya/ASCON-FPGA"><img src="assets/projects/ascon.svg" width="49%" alt="Ascon Secure Element: Lightweight encryption + RO-PUF for document anti-forgery" /></a>
+<a href="https://github.com/akiratanaya/autonav-slam-ros2"><img src="assets/projects/slam.svg" width="49%" alt="SlamNav Workspace: Autonomous navigation for omnidirectional robots" /></a>
+<a href="https://github.com/akiratanaya/temperature_control"><img src="assets/projects/temp.svg" width="49%" alt="ESP32 Temp Control: PID control with FreeRTOS and a local web dashboard" /></a>
+<a href="https://github.com/akiratanaya/cardiac-vesicular-wheeze-filter"><img src="assets/projects/cardiac.svg" width="49%" alt="Stethoscope Filters: Separates heart, breath and wheeze sounds" /></a>
+<a href="https://github.com/akiratanaya/psd-speech-enhancement-filter"><img src="assets/projects/speech.svg" width="49%" alt="Speech Enhancement: Spectral analysis and digital filtering of noisy speech" /></a>
+</p>
+
+## Skills
+
 ### Chip & FPGA Design
 
 ![Verilog](https://img.shields.io/badge/Verilog-2c5f84?style=for-the-badge)
