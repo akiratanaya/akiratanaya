@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" font-family="Verdana,DejaVu Sans,sans-serif">
-<rect width="440" height="200" rx="18" fill="#1d3b53"/>
+<rect width="440" height="200" rx="18" fill="#2f2933"/>
 <path d="M0 172q110-20 220-4t220-8v22q0 18-18 18H18q-18 0-18-18z" fill="#ff9eae" opacity=".18"/>
 <circle cx="392" cy="48" r="32" fill="#ff9eae" opacity=".16"/><g transform="translate(368,24)" color="#ff9eae"><path d="M2 26h10l5-14 8 28 6-20 4 6h11" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="24" y="40" font-size="12" font-weight="bold" letter-spacing="2" fill="#ff9eae">ANALOG CIRCUIT</text>
 <text x="24" y="78" font-size="22" font-weight="bold" fill="#ffffff">Stethoscope Filters</text>
-<text x="24" y="112" font-size="15" fill="#cfe2f0">Separates heart, breath and</text><text x="24" y="134" font-size="15" fill="#cfe2f0">wheeze sounds</text>
+<text x="24" y="112" font-size="15" fill="#eadfd5">Separates heart, breath and</text><text x="24" y="134" font-size="15" fill="#eadfd5">wheeze sounds</text>
 <text x="24" y="180" font-size="13" fill="#ff9eae">LTspice</text></svg>
